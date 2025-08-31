@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+   background-color: black;
+    display: flex;
+    align-items: center;    
+    justify-content: space-between;     
+    padding: 20px; 
+}
+
+nav h1 {
+    color: white;
+}
+
+header h1 {
+    color: white;
+}
+
+header {
+    background: linear-gradient(to top, pink, red);
+
+}
+
+header p {
+    color: white;
+}
+
+main div {
+    width: 400px;
+    height: 450px;
+    border: 2px solid black;
+    margin: auto;
+    background-color: aqua;
+    color: white;
+    align-items: center;
+    box-shadow: 20px 20px 20px black;
+}
+
+main div h1 {
+    margin: auto;
+}
+
+main div button {
+    padding: 20px;
+    background-color: black;
+    color: white;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    border-radius: 50px;
+    border: 0;
+}
+
+main div {
+    color: black;
+}
+
+main {
+      
+    background: linear-gradient(135deg, black, red);
+
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+
+footer {
+background: linear-gradient(to right, yellow, green);
+    color: white;
+}
+
+.box1 {
+    display: flex;
+justify-content: space-around;
+text-decoration: none;
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+}
+
+.box3 {
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+    
+}
+
+.box4 {
+    display: flex;
+justify-content: space-around;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+header h1 {
+    animation: fadeIn 2s ease-in;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a:hover {
+    color: yellow;
+    border-bottom: 2px solid yellow;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    main div {
+        width: 90%;
+    }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+main div {
+  animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+main div {
+  animation: fadeIn 1.5s ease-out;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+nav a:hover {
+  color: yellow;
+  text-decoration: underline;
+}
+
+
